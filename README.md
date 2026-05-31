@@ -42,5 +42,5 @@
 
 ### 1. استنساخ المستودع
 ```bash
-git clone https://github.com/username/rag-django-assistant.git
+git clone https://github.com/areejalmoufleh/Enterprise-RAG-Assistant.git
 cd rag-django-assistant
