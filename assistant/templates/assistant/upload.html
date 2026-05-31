@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>رفع مستند</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="container mt-5">
+    <h2>رفع مستند PDF للاستفسار</h2>
+    <form method="post" enctype="multipart/form-data">
+        {% csrf_token %}
+        <input class="form-control" type="file" name="document" accept=".pdf" required>
+        <button class="btn btn-primary mt-3">رفع ومعالجة</button>
+    </form>
+</body>
+</html>
